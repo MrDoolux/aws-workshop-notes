@@ -1,0 +1,6 @@
+[submodule "dynamo"]
+	path = dynamo
+	url = https://github.com/MrDoolux/dynamo.git
+[submodule "snapshot"]
+	path = snapshot
+	url = https://github.com/MrDoolux/snapshot.git
